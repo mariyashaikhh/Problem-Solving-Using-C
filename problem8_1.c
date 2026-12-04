@@ -1,7 +1,9 @@
-#include<stdio.h>
 /*Name:-Mariya Shaikh
  Roll No:-IT075
  Batch:-F1*/
+
+#include<stdio.h>
+
 int main()
 {
 	int i;
