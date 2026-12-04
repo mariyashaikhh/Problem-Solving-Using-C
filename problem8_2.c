@@ -1,7 +1,9 @@
-#include<stdio.h>
 /*Name:-Mariya Shaikh
  Roll no:-IT075
  Batch:-F1*/
+
+#include<stdio.h>
+
 #define MAXVAL 50
 #define COUNTER 11
 int main()
